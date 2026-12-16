@@ -1,3 +1,19 @@
+# Finiteness of the single-new-prime exceptions among positive starting integers
+
+## Original statement
+
+Is the set $\{n\ge 1:v_1(n)=1\}$ finite?
+
+## Source or original work
+
+Paul Erdős and John L. Selfridge, Some problems on the prime factors of consecutive integers, Illinois Journal of Mathematics 11 (1967), no. 3, pp. 428–430. DOI 10.1215/ijm/1256054564. Printed p. 428, the clause on finiteness of the exceptions after the general limit conjecture.
+
+## Definitions and assumptions
+
+Let $n$ be a positive integer and $k$ a nonnegative integer. Let $v(n,k)$ count the distinct prime divisors of $n+k$ that divide none of the $n+i$ with $0\le i<k$. Equivalently, they are the prime divisors $p$ of $n+k$ with $p>k$. Put $v_1(n)=\max_{k\ge 1}v(n,k)$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
